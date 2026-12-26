@@ -53,7 +53,7 @@ function unfeeder() {
 
 	if (hideNextFeed === "true" && document.URL.includes("watch")) {
 		(
-			document.querySelector("ytd-player button.ytp-autonav-toggle:has([aria-checked='true']") as
+			document.querySelector("ytd-player button.ytp-autonav-toggle:has([aria-checked='true'])") as
 				| HTMLButtonElement
 				| undefined
 		)?.click();
