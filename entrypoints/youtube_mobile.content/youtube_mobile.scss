@@ -42,7 +42,7 @@
 	ytm-item-section-renderer[section-identifier="related-items"] {
 		display: none;
 	}
-	button.ytm-autonav-toggle-button-container {
+	player-autonav-toggle:has(button[aria-pressed="false"]) {
 		display: none;
 	}
 }
